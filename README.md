@@ -1,6 +1,30 @@
+<div align="center">
+
 # ClaimLens · 클레임렌즈
 
-출고 사진과 고객 제출 사진을 주문별로 연결하고, OpenAI 사진 분석으로 담당자의 반품·보증 검토를 돕는 로컬 웹앱입니다.
+**주문별로 출고 사진과 반품 사진을 나란히 보고, 차이점과 추가 확인이 필요한 부분을 기록합니다.**
+
+![Next.js](https://img.shields.io/badge/Next.js-263951?style=flat-square) ![TypeScript](https://img.shields.io/badge/TypeScript-2254A3?style=flat-square) ![SQLite](https://img.shields.io/badge/SQLite-146858?style=flat-square) ![OpenAI](https://img.shields.io/badge/OpenAI-65439D?style=flat-square)
+
+[시작하기](#시작하기) · [사진 비교](#사용-순서) · [검증](#개발-및-검증) · [운영 범위](#운영-범위)
+
+</div>
+
+## 기술 스택
+
+| 영역 | 기술 | 역할 |
+| :--- | :--- | :--- |
+| 검토 화면 | Next.js · React · GSAP | 접수, 사진 확대와 처리 이력 |
+| 이미지 처리 | Sharp · OpenAI Responses API | 사진 크기 조정과 관찰 결과 구조화 |
+| 저장 | Node.js · SQLite | 작업공간별 접수와 검토 기록 |
+
+## 검토 흐름
+
+| 출고 담당자 | 고객 | 검토 담당자 |
+| --- | --- | --- |
+| 주문과 출고 사진 등록 | 제출 링크로 사진 전송 | 사진 비교 후 처리 사유 기록 |
+
+> AI는 관찰한 차이와 불확실한 부분을 제시합니다. 최종 판단은 담당자가 내립니다.
 
 ## 시작하기
 
